@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vlogger Itiwala | Social Hub</title>
+<meta name="description" content="Explore Vlogger Itiwala's Instagram, YouTube and Facebook.">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg: #080914;
+  --surface: #17192e;
+  --purple: #9874ff;
+  --pink: #ff65bd;
+  --cyan: #5ceaff;
+  --text: #fff;
+  --muted: #a5a8c4;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: 'Outfit', Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: -30%;
+  z-index: -2;
+  background:
+    radial-gradient(circle at 20% 30%, #5428a833, transparent 35%),
+    radial-gradient(circle at 80% 25%, #ec3a8c22, transparent 35%),
+    radial-gradient(circle at 50% 90%, #087bba22, transparent 40%);
+  animation: backgroundMove 15s ease-in-out infinite alternate;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .13;
+  background-image: radial-gradient(#fff .6px, transparent .6px);
+  background-size: 25px 25px;
+}
+
+@keyframes backgroundMove {
+  from { transform: translate(-3%, -2%) scale(1); }
+  to { transform: translate(3%, 2%) scale(1.12); }
+}
+
+/* ================= INTRO ================= */
+
+#intro {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: #05050c;
+  animation: introExit 1s ease 5s forwards;
+}
+
+.intro-glow {
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #8b5cff66, #ff45bb22, transparent 70%);
+  filter: blur(50px);
+  animation: introGlow 3s ease-in-out infinite alternate;
+}
+
+.intro-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+  animation: introReveal 1s ease both;
+}
+
+.intro-line {
+  width: 0;
+  height: 2px;
+  margin: 0 auto 30px;
+  background: linear-gradient(90deg, transparent, #a78bff, #ff6ac8, transparent);
+  box-shadow: 0 0 20px #a78bff;
+  animation: lineReveal 1.2s ease .3s forwards;
+}
+
+.intro-label {
+  color: #b7a5ff;
+  font-size: 13px;
+  letter-spacing: 7px;
+  opacity: 0;
+  animation: textReveal .8s ease .7s forwards;
+}
+
+.intro-logo {
+  margin: 22px 0;
+  font-size: clamp(42px, 10vw, 85px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -3px;
+  background: linear-gradient(120deg, #fff, #b49aff, #ff82d0, #fff);
+  background-size: 250% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  opacity: 0;
+  animation:
+    logoReveal 1.2s cubic-bezier(.2,.8,.2,1) .8s forwards,
+    logoShine 3s linear 2s infinite;
+}
+
+.intro-logo span {
+  display: block;
+  margin-top: 10px;
+  font-size: .55em;
+  letter-spacing: 8px;
+}
+
+.intro-tagline {
+  color: #a5a5c5;
+  font-size: 12px;
+  letter-spacing: 4px;
+  opacity: 0;
+  animation: textReveal .8s ease 1.6s forwards;
+}
+
+.intro-loader {
+  width: 180px;
+  height: 2px;
+  margin: 35px auto 0;
+  overflow: hidden;
+  background: #ffffff18;
+  opacity: 0;
+  animation: textReveal .5s ease 1.8s forwards;
+}
+
+.intro-loader-fill {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #9874ff, #ff65bd, #5ceaff);
+  transform: scaleX(0);
+  transform-origin: left;
+  animation: loaderFill 3s linear 1.8s forwards;
+}
+
+@keyframes introReveal {
+  from { opacity: 0; transform: scale(1.1); filter: blur(10px); }
+  to { opacity: 1; transform: scale(1); filter: blur(0); }
+}
+
+@keyframes logoReveal {
+  from { opacity: 0; transform: translateY(40px) scale(.9); filter: blur(15px); }
+  to { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+}
+
+@keyframes textReveal {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes lineReveal {
+  to { width: min(350px, 80vw); }
+}
+
+@keyframes introGlow {
+  from { transform: scale(.8); opacity: .5; }
+  to { transform: scale(1.3); opacity: 1; }
+}
+
+@keyframes logoShine {
+  to { background-position: 250% center; }
+}
+
+@keyframes loaderFill {
+  to { transform: scaleX(1); }
+}
+
+@keyframes introExit {
+  to { opacity: 0; visibility: hidden; pointer-events: none; }
+}
+
+/* ================= HEADER ================= */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+  background: #080914cc;
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid #ffffff12;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: 800;
+  background: linear-gradient(90deg, #fff, #b9a4ff, #ff91d5);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+button, a {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+button {
+  color: inherit;
+}
+
+.home-btn {
+  border: 1px solid #a68bff55;
+  border-radius: 12px;
+  padding: 11px 21px;
+  background: linear-gradient(135deg, #8060e9, #a34de0);
+  font-weight: 600;
+  transition: .3s;
+}
+
+.home-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 30px #9874ff66;
+}
+
+/* ================= MAIN ================= */
+
+.wrap {
+  width: min(1100px, 100%);
+  margin: auto;
+  padding: 30px 22px 70px;
+}
+
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+  animation: pageEnter .55s cubic-bezier(.2,.8,.2,1) both;
+}
+
+@keyframes pageEnter {
+  from { opacity: 0; transform: translateY(22px); filter: blur(5px); }
+  to { opacity: 1; transform: translateY(0); filter: blur(0); }
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 95px 10px 80px;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: #8d59ff20;
+  filter: blur(70px);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.eyebrow {
+  display: inline-block;
+  padding: 8px 16px;
+  border: 1px solid #9874ff55;
+  border-radius: 50px;
+  color: #c7b5ff;
+  background: #9874ff12;
+  font-size: 13px;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+  animation: float 4s ease-in-out infinite;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 7vw, 76px);
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -2px;
+  margin-bottom: 22px;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #a78bff, #ff79c6, #70eaff);
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: gradientShift 5s linear infinite;
+}
+
+@keyframes gradientShift {
+  to { background-position: 200% center; }
+}
+
+.hero p {
+  max-width: 550px;
+  margin: auto;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+/* ================= SOCIAL CARDS ================= */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.card {
+  --accent: #9874ff;
+  position: relative;
+  overflow: hidden;
+  padding: 35px 25px;
+  text-align: center;
+  border: 1px solid #ffffff15;
+  border-radius: 24px;
+  background: linear-gradient(145deg, #1b1d32dd, #111322dd);
+  backdrop-filter: blur(15px);
+  cursor: pointer;
+  transition: .4s;
+  animation: cardEnter .7s both;
+}
+
+.card:nth-child(2) { animation-delay: .12s; }
+.card:nth-child(3) { animation-delay: .24s; }
+
+@keyframes cardEnter {
+  from { opacity: 0; transform: translateY(35px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  top: -120px;
+  right: -100px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: .12;
+  filter: blur(45px);
+  transition: .4s;
+}
+
+.card:hover {
+  transform: translateY(-12px) scale(1.02);
+  border-color: var(--accent);
+  box-shadow: 0 20px 60px #0005, 0 0 30px #9874ff22;
+}
+
+.card:hover::before {
+  opacity: .35;
+  transform: scale(1.5);
+}
+
+.instagram { --accent: #ff70bb; }
+.youtube { --accent: #ff5353; }
+.facebook { --accent: #60a5ff; }
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 22px;
+  border-radius: 23px;
+  font-size: 37px;
+  background: #ffffff0b;
+  border: 1px solid #ffffff12;
+  transition: .4s;
+}
+
+.card:hover .icon {
+  transform: rotate(-8deg) scale(1.12);
+  background: #9874ff22;
+}
+
+.card h3 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.explore {
+  display: inline-block;
+  margin-top: 22px;
+  font-size: 14px;
+  color: var(--accent);
+  font-weight: 600;
+  transition: .3s;
+}
+
+.card:hover .explore {
+  letter-spacing: 1px;
+}
+
+/* ================= INNER PAGES ================= */
+
+.page-heading {
+  padding: 35px 0 25px;
+}
+
+.page-heading h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  margin-bottom: 12px;
+}
+
+.page-heading p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 5px 0 22px;
+  padding: 10px 17px;
+  border: 1px solid #ffffff15;
+  border-radius: 11px;
+  background: #ffffff08;
+  transition: .3s;
+}
+
+.back:hover {
+  background: #9874ff22;
+  border-color: #9874ff88;
+  transform: translateX(-4px);
+}
+
+.profile-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 8px 12px 0;
+  padding: 13px 20px;
+  border: 1px solid #a58bff66;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #8060e9, #a34de0);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.profile-link:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px #9874ff33;
+}
+
+.category-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.category {
+  position: relative;
+  overflow: hidden;
+  padding: 25px 20px;
+  text-align: left;
+  background: #17192ecc;
+  border: 1px solid #ffffff15;
+  border-radius: 18px;
+  font-size: 17px;
+  font-weight: 600;
+  transition: .35s;
+}
+
+.category::after {
+  content: "↗";
+  position: absolute;
+  right: 20px;
+  color: var(--purple);
+  transition: .3s;
+}
+
+.category:hover {
+  transform: translateY(-6px);
+  border-color: #9874ff88;
+  background: #26203d;
+  box-shadow: 0 15px 35px #0003;
+}
+
+.category:hover::after {
+  transform: translate(4px, -4px);
+}
+
+/* ================= VIDEO CARDS ================= */
+
+.video-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.video-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 150px;
+  padding: 22px;
+  border: 1px solid #ffffff15;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #1b1d32dd, #111322dd);
+  text-decoration: none;
+  color: white;
+  transition: .35s;
+}
+
+.video-card:hover {
+  transform: translateY(-7px);
+  border-color: #9874ff;
+  box-shadow: 0 15px 35px #9874ff15;
+}
+
+.video-number {
+  color: #b5a0ff;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.video-card h3 {
+  font-size: 19px;
+  margin: 20px 0;
+}
+
+.watch {
+  color: #a995ff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.note {
+  color: var(--muted);
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+  padding: 30px 20px;
+  text-align: center;
+  border-top: 1px solid #ffffff12;
+  color: #8588a5;
+  font-size: 14px;
+}
+
+footer span {
+  color: #c1adff;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 750px) {
+  header { padding: 16px 5%; }
+  .logo { font-size: 19px; }
+
+  .wrap { padding: 20px 16px 50px; }
+
+  .hero { padding: 70px 5px 55px; }
+
+  .hero h1 { letter-spacing: -1px; }
+  .hero p { font-size: 15px; }
+
+  .cards,
+  .category-list,
+  .video-list {
+    grid-template-columns: 1fr;
+  }
+
+  .card { padding: 28px 22px; }
+  .category { padding: 22px; }
+  .video-card { min-height: 125px; }
+
+  .intro-logo { letter-spacing: -2px; }
+  .intro-logo span { letter-spacing: 5px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- CINEMATIC INTRO -->
+
+<div id="intro">
+  <div class="intro-glow"></div>
+
+  <div class="intro-content">
+    <div class="intro-line"></div>
+
+    <p class="intro-label">WELCOME TO</p>
+
+    <h1 class="intro-logo">
+      VLOGGER
+      <span>ITIWALA</span>
+    </h1>
+
+    <p class="intro-tagline">YOUR ENTERTAINMENT HUB</p>
+
+    <div class="intro-loader">
+      <div class="intro-loader-fill"></div>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+
+<header>
+  <div class="logo">Vlogger Itiwala</div>
+  <button class="home-btn" id="homeButton">⌂ Home</button>
+</header>
+
+<main class="wrap">
+
+<!-- HOME PAGE -->
+
+<section id="homePage" class="page active">
+
+  <div class="hero">
+    <div class="eyebrow">✦ OFFICIAL SOCIAL HUB ✦</div>
+
+    <h1>
+      Welcome to<br>
+      <span class="gradient-text">Vlogger Itiwala</span>
+    </h1>
+
+    <p>
+      Your one-stop destination for the latest reels, shorts,
+      vlogs and comedy videos. Explore all my social platforms
+      in one place.
+    </p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card instagram" data-page="instagramPage" tabindex="0" role="button">
+      <div class="icon">📸</div>
+      <h3>Instagram</h3>
+      <p>Reels, photos and updates</p>
+      <span class="explore">Explore Instagram →</span>
+    </div>
+
+    <div class="card youtube" data-page="youtubePage" tabindex="0" role="button">
+      <div class="icon">▶</div>
+      <h3>YouTube</h3>
+      <p>Shorts, vlogs and videos</p>
+      <span class="explore">Explore YouTube →</span>
+    </div>
+
+    <div class="card facebook" data-page="facebookPage" tabindex="0" role="button">
+      <div class="icon">📘</div>
+      <h3>Facebook</h3>
+      <p>Videos and updates</p>
+      <span class="explore">Explore Facebook →</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+
+<section id="instagramPage" class="page">
+  <button class="back" data-home>← Back</button>
+
+  <div class="page-heading">
+    <h1>📸 Instagram</h1>
+    <p>Explore my latest reels, vlogs and comedy content.</p>
+  </div>
+
+  <a class="profile-link" href="https://www.instagram.com/vlogger__itiwala/" target="_blank" rel="noopener">
+    Open Instagram Profile ↗
+  </a>
+
+  <div class="category-list">
+    <button class="category" data-page="instagramReels">🔥 Popular Reels</button>
+    <button class="category" data-page="instagramVlogs">🎬 Vlogs</button>
+    <button class="category" data-page="instagramComedy">😂 Comedies</button>
+  </div>
+</section>
+
+<!-- YOUTUBE -->
+
+<section id="youtubePage" class="page">
+  <button class="back" data-home>← Back</button>
+
+  <div class="page-heading">
+    <h1>▶ YouTube</h1>
+    <p>Watch shorts, vlogs and entertaining videos.</p>
+  </div>
+
+  <a class="profile-link" href="https://www.youtube.com/@technical_aadi_here" target="_blank" rel="noopener">
+    Open YouTube Channel ↗
+  </a>
+
+  <div class="category-list">
+    <button class="category" data-page="youtubeReels">🔥 Popular Shorts</button>
+    <button class="category" data-page="youtubeVlogs">🎬 Vlogs</button>
+    <button class="category" data-page="youtubeComedy">😂 Comedies</button>
+  </div>
+</section>
+
+<!-- FACEBOOK -->
+
+<section id="facebookPage" class="page">
+  <button class="back" data-home>← Back</button>
+
+  <div class="page-heading">
+    <h1>📘 Facebook</h1>
+    <p>Explore videos, reels and updates.</p>
+  </div>
+
+  <a class="profile-link" href="https://www.facebook.com/share/1ACBMkqxYZ/" target="_blank" rel="noopener">
+    Open Facebook Profile ↗
+  </a>
+
+  <div class="category-list">
+    <button class="category" data-page="facebookReels">🔥 Popular Reels</button>
+    <button class="category" data-page="facebookVlogs">🎬 Vlogs</button>
+    <button class="category" data-page="facebookComedy">😂 Comedies</button>
+  </div>
+</section>
+
+<!-- INSTAGRAM REELS -->
+
+<section id="instagramReels" class="page">
+  <button class="back" data-home>← Home</button>
+  <div class="page-heading">
+    <h1>Instagram — Popular Reels</h1>
+    <p>Check out some of my popular reels.</p>
+  </div>
+
+  <div class="video-list">
+    <a class="video-card" href="https://www.instagram.com/reel/DgkccY1tKij/?knvt=cnEzc3FrcmNmZm44" target="_blank" rel="noopener">
+      <span class="video-number">REEL 01</span>
+      <h3>Popular Reel 1</h3>
+      <span class="watch">Watch Reel ↗</span>
+    </a>
+
+    <a class="video-card" href="https://www.instagram.com/reel/DfEzJZCNIJO/?jplx=MXkxcnIyNHM0aWN5bw==" target="_blank" rel="noopener">
+      <span class="video-number">REEL 02</span>
+      <h3>Popular Reel 2</h3>
+      <span class="watch">Watch Reel ↗</span>
+    </a>
+
+    <a class="video-card" href="https://www.instagram.com/reel/Da-eEr7sbyW/?avpt=cmFvODZrYTYyaDJ1" target="_blank" rel="noopener">
+      <span class="video-number">REEL 03</span>
+      <h3>Popular Reel 3</h3>
+      <span class="watch">Watch Reel ↗</span>
+    </a>
+  </div>
+</section>
+
+<!-- INSTAGRAM VLOGS -->
+
+<section id="instagramVlogs" class="page">
+  <button class="back" data-home>← Home</button>
+  <div class="page-heading">
+    <h1>Instagram — Vlogs</h1>
+    <p>Watch my latest vlog videos.</p>
+  </div>
+
+  <div class="video-list">
+    <a class="video-card" href="https://www.instagram.com/reel/DO_MdYDDIgR/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==" target="_blank" rel="noopener">
+      <span class="video-number">VLOG 01</span>
+      <h3>Vlog 1</h3>
+      <span class="watch">Watch Vlog ↗</span>
+    </a>
+
+    <a class="video-card" href="https://www.instagram.com/vlogger__itiwala/reel/DbqKENsthMC/" target="_blank" rel="noopener">
+      <span class="video-number">VLOG 02</span>
+      <h3>Vlog 2</h3>
+      <span class="watch">Watch Vlog ↗</span>
+    </a>
+
+    <a class="video-card" href="https://www.instagram.com/vlogger__itiwala/reel/DcYrQ_hsZCd/" target="_blank" rel="noopener">
+      <span class="video-number">VLOG 03</span>
+      <h3>Vlog 3</h3>
+      <span class="watch">Watch Vlog ↗</span>
+    </a>
+  </div>
+</section>
+
+<!-- INSTAGRAM COMEDY -->
+
+<section id="instagramComedy" class="page">
+  <button class="back" data-home>← Home</button>
+  <div class="page-heading">
+    <h1>Instagram — Comedies</h1>
+    <p>Enjoy funny and entertaining reels.</p>
+  </div>
+
+  <div class="video-list">
+    <a class="video-card" href="https://www.instagram.com/vlogger__itiwala/reel/DfhZfKoIe3T/" target="_blank" rel="noopener">
+      <span class="video-number">COMEDY 01</span>
+      <h3>Comedy Reel 1</h3>
+      <span class="watch">Watch Reel ↗</span>
+    </a>
+
+    <a class="video-card" href="https://www.instagram.com/vlogger__itiwala/reel/DbstATJMHoH/" target="_blank" rel="noopener">
+      <span class="video-number">COMEDY 02</span>
+      <h3>Comedy Reel 2</h3>
+      <span class="watch">Watch Reel ↗</span>
+    </a>
+
+    <a class="video-card" href="https://www.instagram.com/reel/DaaI5-rMtYo/?utm_source=ig_web_copy_link&lqvp=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==" target="_blank" rel="noopener">
+      <span class="video-number">COMEDY 03</span>
+      <h3>Comedy Reel 3</h3>
+      <span class="watch">Watch Reel ↗</span>
+    </a>
+  </div>
+</section>
+
+<!-- YOUTUBE SHORTS -->
+
+<section id="youtubeReels" class="page">
+  <button class="back" data-home>← Home</button>
+  <div class="page-heading">
+    <h1>YouTube — Popular Shorts</h1>
+    <p>Watch some of my popular YouTube shorts.</p>
+  </div>
+
+  <div class="video-list">
+    <a class="video-card" href="https://www.youtube.com/shorts/7meYzEMLcuI?feature=share" target="_blank" rel="noopener">
+      <span class="video-number">SHORT 01</span>
+      <h3>Popular Short 1</h3>
+      <span class="watch">Watch Short ↗</span>
+    </a>
+
+    <a class="video-card" href="https://www.youtube.com/shorts/1Mh64urqyGU?feature=share" target="_blank" rel="noopener">
+      <span class="video-number">SHORT 02</span>
+      <h3>Popular Short 2</h3>
+      <span class="watch">Watch Short ↗</span>
+    </a>
+
+    <a class="video-card" href="https://www.youtube.com/shorts/ploHJy6io2w?feature=share" target="_blank" rel="noopener">
+      <span class="video-number">SHORT 03</span>
+      <h3>Popular Short 3</h3>
+      <span class="watch">Watch Short ↗</span>
+    </a>
+  </div>
+</section>
+
+<!-- YOUTUBE VLOGS -->
+
+<section id="youtubeVlogs" class="page">
+  <button class="back" data-home>← Home</button>
+  <div class="page-heading">
+    <h1>YouTube — Vlogs</h1>
+    <p>My YouTube vlog collection.</p>
+  </div>
+  <p class="note">Vlog links can be added here whenever you have them.</p>
+</section>
+
+<!-- YOUTUBE COMEDY -->
+
+<section id="youtubeComedy" class="page">
+  <button class="back" data-home>← Home</button>
+  <div class="page-heading">
+    <h1>YouTube — Comedies</h1>
+    <p>Enjoy funny YouTube shorts.</p>
+  </div>
+
+  <div class="video-list">
+    <a class="video-card" href="https://www.youtube.com/shorts/14I50sLvLTA?feature=share" target="_blank" rel="noopener">
+      <span class="video-number">COMEDY 01</span>
+      <h3>Comedy 1</h3>
+      <span class="watch">Watch Short ↗</span>
+    </a>
+
+    <a class="video-card" href="https://www.youtube.com/shorts/dgwUKH6IPvI?feature=share" target="_blank" rel="noopener">
+      <span class="video-number">COMEDY 02</span>
+      <h3>Comedy 2</h3>
+      <span class="watch">Watch Short ↗</span>
+    </a>
+
+    <a class="video-card" href="https://www.youtube.com/shorts/0RamYw5bkSk?feature=share" target="_blank" rel="noopener">
+      <span class="video-number">COMEDY 03</span>
+      <h3>Comedy 3</h3>
+      <span class="watch">Watch Short ↗</span>
+    </a>
+  </div>
+</section>
+
+<!-- FACEBOOK REELS -->
+
+<section id="facebookReels" class="page">
+  <button class="back" data-home>← Home</button>
+  <div class="page-heading">
+    <h1>Facebook — Popular Reels</h1>
+    <p>Watch my popular Facebook reels.</p>
+  </div>
+
+  <div class="video-list">
+    <a class="video-card" href="https://www.facebook.com/reel/973783598944882" target="_blank" rel="noopener">
+      <span class="video-number">REEL 01</span>
+      <h3>Popular Reel 1</h3>
+      <span class="watch">Watch Reel ↗</span>
+    </a>
+
+    <a class="video-card" href="https://www.facebook.com/reel/3692386750934891" target="_blank" rel="noopener">
+      <span class="video-number">REEL 02</span>
+      <h3>Popular Reel 2</h3>
+      <span class="watch">Watch Reel ↗</span>
+    </a>
+
+    <a class="video-card" href="https://www.facebook.com/reel/1792164655379739" target="_blank" rel="noopener">
+      <span class="video-number">REEL 03</span>
+      <h3>Popular Reel 3</h3>
+      <span class="watch">Watch Reel ↗</span>
+    </a>
+  </div>
+</section>
+
+<!-- FACEBOOK VLOGS -->
+
+<section id="facebookVlogs" class="page">
+  <button class="back" data-home>← Home</button>
+  <div class="page-heading">
+    <h1>Facebook — Vlogs</h1>
+    <p>My Facebook vlog collection.</p>
+  </div>
+  <p class="note">Vlog links can be added here whenever you have them.</p>
+</section>
+
+<!-- FACEBOOK COMEDY -->
+
+<section id="facebookComedy" class="page">
+  <button class="back" data-home>← Home</button>
+  <div class="page-heading">
+    <h1>Facebook — Comedies</h1>
+    <p>Enjoy funny Facebook reels.</p>
+  </div>
+
+  <div class="video-list">
+    <a class="video-card" href="https://www.facebook.com/reel/1764323477909115" target="_blank" rel="noopener">
+      <span class="video-number">COMEDY 01</span>
+      <h3>Comedy Reel 1</h3>
+      <span class="watch">Watch Reel ↗</span>
+    </a>
+
+    <a class="video-card" href="https://www.facebook.com/reel/1598814735201189" target="_blank" rel="noopener">
+      <span class="video-number">COMEDY 02</span>
+      <h3>Comedy Reel 2</h3>
+      <span class="watch">Watch Reel ↗</span>
+    </a>
+
+    <a class="video-card" href="https://www.facebook.com/reel/4317675725165857" target="_blank" rel="noopener">
+      <span class="video-number">COMEDY 03</span>
+      <h3>Comedy Reel 3</h3>
+      <span class="watch">Watch Reel ↗</span>
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © 2026 <span>Vlogger Itiwala</span> · All Rights Reserved
+</footer>
+
+<script>
+/* PAGE NAVIGATION */
+
+function showPage(pageId) {
+  const pages = document.querySelectorAll(".page");
+  const target = document.getElementById(pageId);
+
+  if (!target) {
+    pageId = "homePage";
+  }
+
+  pages.forEach(function(page) {
+    page.classList.remove("active");
+  });
+
+  document.getElementById(pageId).classList.add("active");
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+}
+
+/* SOCIAL CARDS AND CATEGORY BUTTONS */
+
+document.querySelectorAll("[data-page]").forEach(function(element) {
+  element.addEventListener("click", function() {
+    showPage(element.getAttribute("data-page"));
+  });
+
+  if (element.tagName !== "BUTTON") {
+    element.addEventListener("keydown", function(event) {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        showPage(element.getAttribute("data-page"));
+      }
+    });
+  }
+});
+
+/* HOME BUTTONS */
+
+document.querySelectorAll("[data-home], #homeButton").forEach(function(button) {
+  button.addEventListener("click", function() {
+    showPage("homePage");
+  });
+});
+
+/* CINEMATIC INTRO */
+
+window.addEventListener("load", function() {
+  const intro = document.getElementById("intro");
+
+  setTimeout(function() {
+    if (intro) {
+      intro.remove();
+    }
+  }, 6000);
+});
+</script>
+
+</body>
+</html>
